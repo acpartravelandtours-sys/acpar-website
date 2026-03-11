@@ -5,13 +5,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Tour Packages</title>
+<title>Travel Inquiry</title>
 
 <script src="https://cdn.tailwindcss.com"></script>
+
+<script>
+
+function toggleFlightFields(){
+
+var type = document.getElementById("serviceType").value;
+
+document.getElementById("domesticFields").style.display="none";
+document.getElementById("internationalFields").style.display="none";
+
+if(type=="Domestic Flight"){
+document.getElementById("domesticFields").style.display="block";
+}
+
+if(type=="International Flight"){
+document.getElementById("internationalFields").style.display="block";
+}
+
+}
+
+</script>
 
 </head>
 
 <body class="bg-gray-100">
+
 
 <header class="bg-orange-500 text-white py-4 shadow">
 
@@ -19,93 +41,214 @@
 
 <div class="flex items-center gap-3">
 <img src="logo.png" class="h-10">
-<h1 class="font-bold text-lg">ACPAR Tours Documents and Travel Services</h1>
+<h1 class="font-bold text-lg">
+ACPAR Tours Documents and Travel Services
+</h1>
 </div>
 
 <nav class="space-x-6">
-
 <a href="index.html">Home</a>
 <a href="passport.html">Passport</a>
 <a href="psa.html">PSA</a>
 <a href="visa.html">Visa</a>
 <a href="tours.html" class="font-bold underline">Tours</a>
 <a href="contact.html">Contact</a>
-
 </nav>
 
 </div>
 
 </header>
 
+
 <section class="bg-orange-100 py-12 text-center">
 
 <h2 class="text-3xl font-bold">
-Tour Packages
+Travel Inquiry
 </h2>
 
 <p class="mt-2">
-Explore the world with our affordable travel packages
+Tours • Domestic Flights • International Flights
 </p>
 
 </section>
 
-<section class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 py-12 px-6">
 
-<div class="bg-white p-6 rounded shadow text-center">
+<section class="max-w-3xl mx-auto py-10">
 
-<h3 class="text-xl font-bold">
-Japan Tour
-</h3>
+<div class="bg-white p-8 rounded shadow">
 
-<p class="text-orange-500 text-2xl font-bold">
-₱58,999
-</p>
+<form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-4">
 
-<p>
-Tokyo • Mt Fuji • Osaka
-</p>
+
+<h3 class="text-xl font-bold">Client Information</h3>
+
+<input required name="Full Name" class="w-full border p-3 rounded" placeholder="Full Name">
+
+<input required name="Contact Number" class="w-full border p-3 rounded" placeholder="Contact Number">
+
+<input required type="email" name="Email Address" class="w-full border p-3 rounded" placeholder="Email Address">
+
+
+<h3 class="text-xl font-bold mt-4">Service Type</h3>
+
+<select id="serviceType" name="Service Type" onchange="toggleFlightFields()" class="w-full border p-3 rounded">
+
+<option value="Tour Package">Tour Package</option>
+<option value="Domestic Flight">Domestic Flight</option>
+<option value="International Flight">International Flight</option>
+
+</select>
+
+
+<!-- DOMESTIC FLIGHT -->
+
+<div id="domesticFields" style="display:none">
+
+<h3 class="text-xl font-bold mt-4">Domestic Flight (Philippines)</h3>
+
+<select name="Departure Airport PH" class="w-full border p-3 rounded">
+
+<option>Manila - NAIA (MNL)</option>
+<option>Cebu - Mactan (CEB)</option>
+<option>Davao (DVO)</option>
+<option>Clark (CRK)</option>
+<option>Iloilo (ILO)</option>
+<option>Bacolod (BCD)</option>
+<option>Kalibo (KLO)</option>
+<option>Caticlan (MPH)</option>
+<option>Puerto Princesa (PPS)</option>
+<option>Tacloban (TAC)</option>
+<option>General Santos (GES)</option>
+<option>Zamboanga (ZAM)</option>
+<option>Butuan (BXU)</option>
+<option>Laguindingan (CGY)</option>
+<option>Dipolog (DPL)</option>
+<option>Pagadian (PAG)</option>
+<option>Ozamiz (OZC)</option>
+<option>Roxas (RXS)</option>
+<option>Legazpi (LGP)</option>
+<option>Laoag (LAO)</option>
+
+</select>
+
+
+<select name="Arrival Airport PH" class="w-full border p-3 rounded">
+
+<option>Manila - NAIA (MNL)</option>
+<option>Cebu - Mactan (CEB)</option>
+<option>Davao (DVO)</option>
+<option>Clark (CRK)</option>
+<option>Iloilo (ILO)</option>
+<option>Bacolod (BCD)</option>
+<option>Kalibo (KLO)</option>
+<option>Caticlan (MPH)</option>
+<option>Puerto Princesa (PPS)</option>
+<option>Tacloban (TAC)</option>
+<option>General Santos (GES)</option>
+<option>Zamboanga (ZAM)</option>
+<option>Butuan (BXU)</option>
+<option>Laguindingan (CGY)</option>
+<option>Dipolog (DPL)</option>
+<option>Pagadian (PAG)</option>
+<option>Ozamiz (OZC)</option>
+<option>Roxas (RXS)</option>
+<option>Legazpi (LGP)</option>
+<option>Laoag (LAO)</option>
+
+</select>
 
 </div>
 
-<div class="bg-white p-6 rounded shadow text-center">
 
-<h3 class="text-xl font-bold">
-Hong Kong Tour
-</h3>
+<!-- INTERNATIONAL -->
 
-<p class="text-orange-500 text-2xl font-bold">
-₱18,999
-</p>
+<div id="internationalFields" style="display:none">
 
-<p>
-Disneyland + City Tour
-</p>
+<h3 class="text-xl font-bold mt-4">International Destination</h3>
+
+<select name="Country Destination" class="w-full border p-3 rounded">
+
+<option>Japan</option>
+<option>South Korea</option>
+<option>China</option>
+<option>Hong Kong</option>
+<option>Taiwan</option>
+<option>Singapore</option>
+<option>Thailand</option>
+<option>Malaysia</option>
+<option>Indonesia</option>
+<option>Vietnam</option>
+<option>United Arab Emirates</option>
+<option>Saudi Arabia</option>
+<option>Qatar</option>
+<option>Kuwait</option>
+<option>Australia</option>
+<option>New Zealand</option>
+<option>United States</option>
+<option>Canada</option>
+<option>United Kingdom</option>
+<option>France</option>
+<option>Germany</option>
+<option>Italy</option>
+<option>Spain</option>
+<option>Switzerland</option>
+
+</select>
 
 </div>
 
-<div class="bg-white p-6 rounded shadow text-center">
 
-<h3 class="text-xl font-bold">
-Korea Tour
-</h3>
+<h3 class="text-xl font-bold mt-4">Travel Dates</h3>
 
-<p class="text-orange-500 text-2xl font-bold">
-₱45,999
-</p>
+<input type="date" name="Departure Date" class="w-full border p-3 rounded">
 
-<p>
-Seoul • Nami Island
-</p>
+<input type="date" name="Return Date" class="w-full border p-3 rounded">
+
+
+<div class="grid grid-cols-3 gap-4">
+
+<input name="Adults" class="border p-3 rounded" placeholder="Adults">
+
+<input name="Children" class="border p-3 rounded" placeholder="Children">
+
+<input name="Infants" class="border p-3 rounded" placeholder="Infants">
+
+</div>
+
+
+<select name="Airline Preference" class="w-full border p-3 rounded">
+
+<option>Any Airline</option>
+<option>Philippine Airlines</option>
+<option>Cebu Pacific</option>
+<option>AirAsia</option>
+
+</select>
+
+
+<textarea name="Message" class="w-full border p-3 rounded" placeholder="Additional request"></textarea>
+
+
+<button class="bg-orange-500 hover:bg-orange-600 text-white w-full py-3 rounded font-bold">
+
+Submit Travel Inquiry
+
+</button>
+
+
+</form>
 
 </div>
 
 </section>
+
 
 <footer class="bg-orange-500 text-white text-center py-6">
 
 © 2026 ACPAR Tours Documents and Travel Services
 
 </footer>
+
 
 </body>
 </html>
