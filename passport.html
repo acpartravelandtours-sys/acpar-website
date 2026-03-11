@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Passport Appointment Assistance</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-gray-100">
+
+
+<header class="bg-orange-500 text-white py-4 shadow">
+
+<div class="max-w-7xl mx-auto flex justify-between items-center px-6">
+
+<div class="flex items-center gap-3">
+
+<img src="logo.png" class="h-10">
+
+<h1 class="font-bold text-lg">
+ACPAR Tours Documents and Travel Services
+</h1>
+
+</div>
+
+<nav class="space-x-6">
+
+<a href="index.html">Home</a>
+<a href="passport.html" class="font-bold underline">Passport</a>
+<a href="psa.html">PSA</a>
+<a href="visa.html">Visa</a>
+<a href="tours.html">Tours</a>
+<a href="contact.html">Contact</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<section class="bg-orange-100 py-12 text-center">
+
+<h2 class="text-3xl font-bold">
+Passport Appointment Assistance
+</h2>
+
+<p class="mt-2">
+New Passport • Renewal • Lost Passport
+</p>
+
+</section>
+
+
+<!-- GCASH PAYMENT SECTION -->
+
+<section class="max-w-3xl mx-auto mt-10">
+
+<div class="bg-white p-8 rounded shadow text-center">
+
+<h3 class="text-2xl font-bold mb-4">
+GCash Payment
+</h3>
+
+<p class="mb-3">
+Passport Assistance Fee: <b>₱1600</b>
+</p>
+
+<p class="mb-6 text-gray-600">
+Please send payment first before submitting the passport request.
+</p>
+
+<img src="gcash-qr.png" class="mx-auto w-56 mb-4">
+
+<p>
+GCash Name: <b>ACPAR Tours Documents and Travel Services</b>
+</p>
+
+<p>
+GCash Number: <b>09XXXXXXXXX</b>
+</p>
+
+</div>
+
+</section>
+
+
+<section class="max-w-3xl mx-auto py-10">
+
+<div class="bg-white p-8 rounded shadow">
+
+<form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-4">
+
+
+<h3 class="text-xl font-bold">Personal Information</h3>
+
+<input required name="Last Name" class="w-full border p-3 rounded" placeholder="Last Name">
+
+<input required name="First Name" class="w-full border p-3 rounded" placeholder="First Name">
+
+<input name="Middle Name" class="w-full border p-3 rounded" placeholder="Middle Name">
+
+<input type="date" name="Date of Birth" required class="w-full border p-3 rounded">
+
+<input name="Place of Birth" class="w-full border p-3 rounded" placeholder="Place of Birth">
+
+<select name="Gender" class="w-full border p-3 rounded">
+<option>Male</option>
+<option>Female</option>
+</select>
+
+<select name="Civil Status" class="w-full border p-3 rounded">
+<option>Single</option>
+<option>Married</option>
+<option>Widowed</option>
+<option>Divorced</option>
+</select>
+
+
+<h3 class="text-xl font-bold mt-4">Citizenship</h3>
+
+<input name="Citizenship" class="w-full border p-3 rounded" placeholder="Citizenship">
+
+<select name="Dual Citizen" class="w-full border p-3 rounded">
+<option>No</option>
+<option>Yes</option>
+</select>
+
+
+<h3 class="text-xl font-bold mt-4">Contact Information</h3>
+
+<input required type="email" name="Email Address" class="w-full border p-3 rounded" placeholder="Email Address">
+
+<input required name="Mobile Number" class="w-full border p-3 rounded" placeholder="Mobile Number">
+
+<input name="Telephone Number" class="w-full border p-3 rounded" placeholder="Telephone Number">
+
+
+<h3 class="text-xl font-bold mt-4">Address</h3>
+
+<input name="House Number" class="w-full border p-3 rounded" placeholder="House / Unit Number">
+
+<input name="Street" class="w-full border p-3 rounded" placeholder="Street">
+
+<input name="Barangay" class="w-full border p-3 rounded" placeholder="Barangay">
+
+<input name="City" class="w-full border p-3 rounded" placeholder="City / Municipality">
+
+<input name="Province" class="w-full border p-3 rounded" placeholder="Province">
+
+<input name="ZIP Code" class="w-full border p-3 rounded" placeholder="ZIP Code">
+
+
+<h3 class="text-xl font-bold mt-4">Parents Information</h3>
+
+<input name="Father Name" class="w-full border p-3 rounded" placeholder="Father's Full Name">
+
+<input name="Mother Maiden Name" class="w-full border p-3 rounded" placeholder="Mother's Maiden Name">
+
+
+<h3 class="text-xl font-bold mt-4">Passport Details</h3>
+
+<select name="Passport Type" class="w-full border p-3 rounded">
+
+<option>New Passport</option>
+<option>Passport Renewal</option>
+<option>Lost Passport</option>
+
+</select>
+
+<input name="Old Passport Number" class="w-full border p-3 rounded" placeholder="Old Passport Number (if renewal)">
+
+
+
+<h3 class="text-xl font-bold mt-4">Appointment Details</h3>
+
+<input name="Preferred DFA Branch" class="w-full border p-3 rounded" placeholder="Preferred DFA Branch">
+
+<input type="date" name="Preferred Appointment Date" class="w-full border p-3 rounded">
+
+<select name="Processing Type" class="w-full border p-3 rounded">
+
+<option>Regular Processing</option>
+<option>Express Processing</option>
+
+</select>
+
+
+<h3 class="text-xl font-bold mt-4">Emergency Contact</h3>
+
+<input name="Emergency Contact Name" class="w-full border p-3 rounded" placeholder="Emergency Contact Name">
+
+<input name="Emergency Contact Number" class="w-full border p-3 rounded" placeholder="Emergency Contact Number">
+
+
+<h3 class="text-xl font-bold mt-4">Payment Information</h3>
+
+<input required name="GCash Reference Number" class="w-full border p-3 rounded" placeholder="Enter GCash Reference Number">
+
+
+<h3 class="text-xl font-bold mt-4">Additional Notes</h3>
+
+<textarea name="Notes" class="w-full border p-3 rounded" placeholder="Additional concerns"></textarea>
+
+
+<button class="bg-orange-500 hover:bg-orange-600 text-white w-full py-3 rounded font-bold">
+
+Submit Passport Appointment Request
+
+</button>
+
+
+</form>
+
+</div>
+
+</section>
+
+
+<footer class="bg-orange-500 text-white text-center py-6">
+
+© 2026 ACPAR Tours Documents and Travel Services
+
+</footer>
+
+
+</body>
+</html>
